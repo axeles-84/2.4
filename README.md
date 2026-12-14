@@ -73,7 +73,9 @@ helm template web-v1 web-app -f web-app/values-v1.yaml | grep image:
 # → image: "nginx:1.25"
 ```
 
-📸 **[Скриншот 1 — структура чарта и линтер](1.PNG)**
+**Скриншот 1 — структура чарта и линтер:**
+
+![Скриншот 1 — структура и линтер](1.PNG)
 
 ---
 
@@ -121,17 +123,29 @@ web-v2   app1        deployed   web-app-0.1.0
 web-v3   app2        deployed   web-app-0.1.0
 ```
 
+**Скриншот 2 — список Helm-релизов:**
+
+![Скриншот 2 — helm list -A](2.PNG)
+
 **Поды в app1 — 4 пода (2 релиза × 2 компонента):**
 
 ```bash
 kubectl get pods -n app1
 ```
 
+**Скриншот 3 — поды в namespace app1:**
+
+![Скриншот 3 — поды в app1](3.PNG)
+
 **Поды в app2 — 2 пода (1 релиз × 2 компонента):**
 
 ```bash
 kubectl get pods -n app2
 ```
+
+**Скриншот 4 — поды в namespace app2:**
+
+![Скриншот 4 — поды в app2](4.PNG)
 
 **Версии образов — ключевой скриншот:**
 
@@ -152,15 +166,9 @@ app2        web-v3-nginx      nginx:1.29
 app2        web-v3-multitool  wbitt/network-multitool:latest
 ```
 
-### 📸 Скриншоты
+**Скриншот 5 — версии образов в разных namespace:**
 
-📸 **[Скриншот 2 — helm list -A](2.PNG)**
-
-📸 **[Скриншот 3 — поды в app1](3.PNG)**
-
-📸 **[Скриншот 4 — поды в app2](4.PNG)**
-
-📸 **[Скриншот 5 — версии образов](5.PNG)**
+![Скриншот 5 — версии образов](5.PNG)
 
 ---
 
